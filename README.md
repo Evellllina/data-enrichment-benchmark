@@ -8,12 +8,14 @@
 
 ## Датасеты
 
+[Скачать архив с датасетами, разметкой и ноутбуками EDA на Google Диске](https://drive.google.com/file/d/1G_cCf-RZU_X1r7ZbNZM1f9cDp6iwGeoi/view?usp=drive_link)
+
 | Данные | Исходный набор | Задача |
 | --- | --- | --- |
 | Отзывы о фильмах | IMDb, [анализ исходного набора](docs/text/text_EDA.ipynb) | Классификация тональности отзывов на положительную и отрицательную |
 | Изображения винограда | Фотографии винограда, [собранные снимки](data/images/) | Разметка областей полигонами и постановка ключевых точек |
 
-Для ручного обогащения собраны [120 отзывов для Label Studio](data/text/reviews_120_label_studio.json) и 50 фотографий винограда. Эвелина разметила [50 отзывов](annotations/evelina/text/text.json) и [49 фотографий](annotations/evelina/images/grape.json). 
+Для ручного обогащения собраны [120 отзывов для Label Studio](data/text/reviews_120_label_studio.json) и 50 фотографий винограда. Эвелина разметила [50 отзывов](annotations/evelina/text/text.json) и [50 фотографий](annotations/evelina/images/grape.json).
 
 ## Как работаем
 
