@@ -1,0 +1,9 @@
+<View>
+  <Image name="image" value="$image" />
+  <PolygonLabels name="cluster_labels" toName="image">
+    <Label value="grape_cluster" />
+  </PolygonLabels>
+  <KeyPointLabels name="berry_labels" toName="image">
+    <Label value="berry" />
+  </KeyPointLabels>
+</View>

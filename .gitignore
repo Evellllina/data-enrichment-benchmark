@@ -1,0 +1,33 @@
+# Python и Jupyter
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# Данные и выгрузки Label Studio хранятся на Google Диске
+/data/
+/annotations/
+/work/
+*.joblib
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Локальные настройки
+.DS_Store
+Thumbs.db
+.env
+.env.local
+
+# Архивы, наборы данных и модели
+*.zip
+!/results/reproducibility.zip
+*.tar
+*.tar.gz
+*.7z
+*.parquet
+*.pkl

@@ -1,0 +1,8 @@
+<View>
+  <Header value="$id" />
+  <Text name="review" value="$review" />
+  <Choices name="sentiment" toName="review" choice="single" required="true">
+    <Choice value="positive" />
+    <Choice value="negative" />
+  </Choices>
+</View>
